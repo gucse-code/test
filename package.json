@@ -1,0 +1,23 @@
+{
+  "name": "finance-dashboard",
+  "version": "1.0.0",
+  "description": "A finance dashboard with dark/light mode support",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
+    "format": "prettier --write \"**/*.{js,jsx,ts,tsx,html,css,json}\""
+  },
+  "keywords": ["finance", "dashboard", "tailwind", "dark-mode"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@tailwindcss/forms": "^0.5.7",
+    "tailwindcss": "^3.3.0",
+    "postcss": "^8.4.31",
+    "autoprefixer": "^10.4.16",
+    "vite": "^5.0.0"
+  }
+}
